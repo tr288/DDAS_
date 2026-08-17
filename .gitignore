@@ -1,0 +1,16 @@
+# Python environments and generated files
+.venv/
+.verify-env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local runtime state and secrets
+.env
+*.db
+storage/
+
+# Editor / OS files
+.vscode/
+.idea/
+Thumbs.db
